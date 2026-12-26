@@ -21,8 +21,7 @@
 
 1. 将 `tetra_tint-1.20.1-1.0.0.jar` 放入整合包的 `mods` 目录。
 2. 确保已安装 Forge 1.20.1（47.x）、Tetra 6.x 与 mutil 6.x。
-3. **不要同时保留旧名称 `tetra_tint-1.0.0.jar`**，两个文件的 `modId` 相同会导致启动冲突。
-4. 首次启动后会自动生成 `config/tetra_tint/` 下的配置、模板与规则目录。
+3. 首次启动后会自动生成 `config/tetra_tint/` 下的配置、模板与规则目录。
 
 ### 下载源码
 
