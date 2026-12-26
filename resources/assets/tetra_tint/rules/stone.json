@@ -1,0 +1,26 @@
+{
+  "id": "stone",
+  "priority": 100,
+  "match": {
+    "categories": [ "stone", "bone" ]
+  },
+  "anchors": [ 24, 68, 107, 150, 190, 216, 255 ],
+  "saturationRange": [ 0.0, 0.30 ],
+  "saturationScale": 1.0,
+  "valueRange": {
+    "inputScale": 1.0,
+    "inputOffset": 0.0,
+    "min": 0.35,
+    "max": 0.80,
+    "reference": 0.6039
+  },
+  "levels": [
+    { "value": 0.130, "saturation": 1.00 },
+    { "value": 0.286, "saturation": 1.00 },
+    { "value": 0.286, "saturation": 1.00 },
+    { "value": 0.353, "saturation": 1.00 },
+    { "value": 0.471, "saturation": 1.00 },
+    { "value": 0.584, "saturation": 1.00 },
+    { "value": 0.702, "saturation": 1.00 }
+  ]
+}

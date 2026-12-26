@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tetra_tint"
+version="1.20.1-1.0.0"
+displayName="Tetra 调色改进"
+authors="baimor"
+logoFile="icon.png"
+description='''修改 Tetra 模块化物品的调色机制：由灰度图、材料颜色与调色规则生成动态贴图，支持配置接管范围，并允许其他模组通过接口提供灰度图、颜色和调色规则。'''
+
+[[dependencies.tetra_tint]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.tetra_tint]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.tetra_tint]]
+    modId="tetra"
+    mandatory=true
+    versionRange="[6.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.tetra_tint]]
+    modId="mutil"
+    mandatory=true
+    versionRange="[6.0.0,)"
+    ordering="NONE"
+    side="BOTH"
