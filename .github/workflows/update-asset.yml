@@ -1,0 +1,35 @@
+name: Update release asset
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '.github/workflows/update-asset.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download jar and upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o /tmp/tetra_tint-1.20.1-1.0.0.jar "https://aka.doubaocdn.com/s/LvgO83USRC"
+          echo "84c2ff4a2e14b90f63fbf7ff3f34ccbdbc45dcdec6ec08273868adab0ef4f7b4  /tmp/tetra_tint-1.20.1-1.0.0.jar" | sha256sum -c -
+          gh release upload v1.20.1-1.0.0 /tmp/tetra_tint-1.20.1-1.0.0.jar --clobber
+      - name: Remove bootstrap workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/update-asset.yml
+          git commit -m "Remove one-time release asset update workflow"
+          git push origin HEAD:main
