@@ -7,6 +7,7 @@
 - 模组 ID：`tetra_tint`
 - 当前版本：`1.20.1-1.0.0`
 - 作者：`baimor`
+- 许可证：MIT
 - 适配环境：Minecraft 1.20.1 / Forge 47.x / Tetra 6.x / mutil 6.x（客户端模组）
 - 仓库地址：https://github.com/Baimor111/Tetra-Tint
 
@@ -106,7 +107,7 @@
 | `skin` | 100 | 分类 `skin` |
 | `scale` | 100 | 分类 `scale` |
 
-渲染时，被接管层与未接管层会按 Tetra 层顺序合成到同一张动态贴图，并通过单个渲染通道绘制
+渲染时，被接管层与未接管层会按 Tetra 层顺序合成到同一张动态贴图，并通过单个渲染通道绘制。
 
 ## 配置说明
 
@@ -229,6 +230,7 @@ pwsh ./build.ps1
 tetra_tint/
 ├─ build.ps1                  # 轻量 javac + jar 构建脚本
 ├─ README.md
+├─ LICENSE                    # MIT 许可证
 ├─ resources/
 │  ├─ META-INF/mods.toml      # 模组元数据与依赖
 │  ├─ icon.png                # 模组图标
@@ -247,6 +249,11 @@ tetra_tint/
 
 ## 说明与限制
 
-- 本仓库目前未附开源许可证，代码默认“保留所有权利（All Rights Reserved）”；如需复用或二次分发源码，请先与作者联系。
 - 修改 `takeover.json` 或调色规则后建议重启游戏以重新加载。
 - 本模组只接管命中配置规则的部件层；未被接管的部件保持 Tetra 原版行为。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
+
+你可以使用、复制、修改、合并、发布、分发、再许可或销售本项目的副本，但需要保留原作者的版权声明和 MIT 许可证文本。软件按“原样”提供，不附带任何担保。
