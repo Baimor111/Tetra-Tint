@@ -15,7 +15,7 @@
 ### 下载模组
 
 - **[点击前往 Releases 下载 `tetra_tint-1.20.1-1.0.0.jar`](https://github.com/Baimor111/Tetra-Tint/releases/latest)**
-- 也可以从 Actions 构建产物或本仓库 README 的说明了解构建方式自行构建。
+- 也可以按下方“从源码构建”的说明自行编译。
 
 安装步骤：
 
