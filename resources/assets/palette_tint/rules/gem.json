@@ -1,0 +1,19 @@
+{
+  "id": "gem",
+  "priority": 100,
+  "match": {
+    "categories": [ "gem" ]
+  },
+  "anchors": [ 24, 68, 107, 150, 190, 216, 255 ],
+  "saturationRange": [ 0.55, 0.90 ],
+  "neutralThreshold": 0.08,
+  "levels": [
+    { "value": 0.150, "saturation": 0.94, "hueOffset": -5.5 },
+    { "value": 0.247, "saturation": 0.94, "hueOffset": -6.0 },
+    { "value": 0.388, "saturation": 0.95, "hueOffset": -6.0 },
+    { "value": 0.541, "saturation": 0.94, "hueOffset": -5.8 },
+    { "value": 0.780, "saturation": 0.94, "hueOffset": -5.6 },
+    { "value": 0.920, "saturation": 0.94, "hueOffset": -5.6 },
+    { "value": 1.000, "saturation": 0.42, "hueOffset": -4.0 }
+  ]
+}

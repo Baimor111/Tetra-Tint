@@ -1,0 +1,25 @@
+{
+  "id": "metal",
+  "priority": 100,
+  "match": {
+    "categories": [ "metal" ]
+  },
+  "anchors": [ 24, 68, 107, 150, 190, 216, 255 ],
+  "saturationRange": [ 0.0, 0.85 ],
+  "valueRange": {
+    "inputScale": 1.0,
+    "inputOffset": 0.0,
+    "min": 0.50,
+    "max": 0.93,
+    "reference": 0.8471
+  },
+  "levels": [
+    { "value": 0.094, "saturation": 1.12 },
+    { "value": 0.267, "saturation": 1.10 },
+    { "value": 0.420, "saturation": 1.06 },
+    { "value": 0.588, "saturation": 1.03 },
+    { "value": 0.745, "saturation": 1.00 },
+    { "value": 0.847, "saturation": 0.72 },
+    { "value": 1.000, "saturation": 0.35 }
+  ]
+}

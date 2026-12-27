@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.palettetint.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "GridTextureModelDataMixin",
+    "ItemModuleMixin",
+    "ItemRendererMixin",
+    "ModularOverrideListMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

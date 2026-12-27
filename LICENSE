@@ -1,21 +1,26 @@
-MIT License
+Copyright (c) 2026 baimor. All rights reserved.
 
-Copyright (c) 2026 baimor
+This license applies to the "Tetra 调色改进" / "palette_tint" mod project, including its source code, compiled binaries, assets, and documentation (the "Software"). All rights are reserved except for the limited permission expressly granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+LIMITED PERMISSION FOR MODPACKS
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may include the unmodified compiled mod file in a modpack and distribute or publish that modpack without separate written permission, provided that all of the following conditions are met:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Source of the mod file. The mod file was obtained directly from an official distribution channel of the project:
+   a. the official CurseForge project page for this mod; or
+   b. the official GitHub repository at https://github.com/Baimor111/Tetra-Tint (including its Releases page).
+   Using official project metadata or APIs to download the mod through a launcher counts as obtaining it from that official channel.
+
+2. Free distribution. The modpack is distributed free of charge. You may not sell the modpack, place it behind a paywall or paid-access tier, or require payment or other consideration to obtain or use it.
+
+3. No modification. The mod file must remain unmodified. You may not modify, decompile, disassemble, repackage, reobfuscate, extract assets from, or create derivative works of the mod or its files.
+
+4. Attribution and notice. You must credit the author "baimor", provide a link to the official project page or GitHub repository, and include or link to this license in the modpack's documentation or credits.
+
+5. No endorsement. You may not state or imply that the author endorses, sponsors, or is affiliated with the modpack.
+
+6. No other distribution. This permission covers inclusion in a modpack only. You may not redistribute the mod file on a standalone basis, upload it to another website or mod repository, bundle it into a different mod, or sublicense it. All other rights, including rights to use, copy, modify, merge, publish, distribute, or sell the Software outside an authorized modpack, remain reserved by the copyright holder.
+
+7. Termination. This limited permission terminates automatically if you breach any of these conditions. Upon termination, you must cease distributing the modpack containing the mod file.
+
+No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

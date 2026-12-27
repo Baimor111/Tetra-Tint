@@ -1,15 +1,17 @@
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
-$version = '1.20.1-1.0.0'
+$version = '1.20.1-1.2.8'
+$jarBase = 'palette_tint'
 $lib = 'C:\Users\34654\Desktop\mc\.minecraft\libraries'
-$modsDir = 'C:\Users\34654\Desktop\mc\.minecraft\versions\深穹：铸渊纪元\mods'
+$modsDir = 'C:\Users\34654\Desktop\mc\.minecraft\versions\1.20.1-Forge_47.4.32\mods'
+$forgeVersion = '1.20.1-47.4.32'
 $jars = @(
-  "$lib\net\minecraftforge\forge\1.20.1-47.4.29\forge-1.20.1-47.4.29-universal.jar",
-  "$lib\net\minecraftforge\forge\1.20.1-47.4.29\forge-1.20.1-47.4.29-client.jar",
+  "$lib\net\minecraftforge\forge\$forgeVersion\forge-$forgeVersion-universal.jar",
+  "$lib\net\minecraftforge\forge\$forgeVersion\forge-$forgeVersion-client.jar",
   "$lib\net\minecraft\client\1.20.1-20230612.114412\client-1.20.1-20230612.114412-srg.jar",
-  "$lib\net\minecraftforge\fmlcore\1.20.1-47.4.29\fmlcore-1.20.1-47.4.29.jar",
-  "$lib\net\minecraftforge\javafmllanguage\1.20.1-47.4.29\javafmllanguage-1.20.1-47.4.29.jar",
-  "$lib\net\minecraftforge\fmlloader\1.20.1-47.4.29\fmlloader-1.20.1-47.4.29.jar",
+  "$lib\net\minecraftforge\fmlcore\$forgeVersion\fmlcore-$forgeVersion.jar",
+  "$lib\net\minecraftforge\javafmllanguage\$forgeVersion\javafmllanguage-$forgeVersion.jar",
+  "$lib\net\minecraftforge\fmlloader\$forgeVersion\fmlloader-$forgeVersion.jar",
   "$lib\net\minecraftforge\forgespi\6.0.0\forgespi-6.0.0.jar",
   "$lib\net\minecraftforge\eventbus\6.2.33\eventbus-6.2.33.jar",
   "$lib\org\spongepowered\mixin\0.8.5\mixin-0.8.5.jar",
@@ -45,14 +47,15 @@ $env:JAVA_TOOL_OPTIONS = '-Duser.language=en'
 & $javac --release 17 -encoding UTF-8 -nowarn -proc:none -cp $cp -d $classes @($srcs)
 if ($LASTEXITCODE -ne 0) { exit 1 }
 Copy-Item -Path (Join-Path $root 'resources\*') -Destination $classes -Recurse -Force
+Copy-Item -LiteralPath (Join-Path $root 'LICENSE') -Destination (Join-Path $classes 'LICENSE') -Force
 $manifest = @"
 Manifest-Version: 1.0
 Implementation-Version: $version
-MixinConfigs: tetra_tint.mixins.json
+MixinConfigs: palette_tint.mixins.json
 "@
 Set-Content -LiteralPath (Join-Path $root 'build\MANIFEST.MF') -Value $manifest -Encoding ASCII
 $jarExe = 'C:\Users\34654\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\jar.exe'
-$jarPath = Join-Path $root "build\tetra_tint-$version.jar"
+$jarPath = Join-Path $root "build\$jarBase-$version.jar"
 if (Test-Path $jarPath) { Remove-Item $jarPath -Force }
 Push-Location $classes
 & $jarExe cfm $jarPath (Join-Path $root 'build\MANIFEST.MF') .

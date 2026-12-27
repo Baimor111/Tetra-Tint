@@ -1,0 +1,25 @@
+{
+  "id": "skin",
+  "priority": 100,
+  "match": {
+    "categories": [ "skin" ]
+  },
+  "anchors": [ 24, 68, 107, 150, 190, 216, 255 ],
+  "saturationRange": [ 0.0, 0.80 ],
+  "valueRange": {
+    "inputScale": 1.0,
+    "inputOffset": 0.24,
+    "min": 0.74,
+    "max": 0.90,
+    "reference": 1.0
+  },
+  "levels": [
+    { "value": 0.120, "saturation": 1.05 },
+    { "value": 0.210, "saturation": 1.00 },
+    { "value": 0.430, "saturation": 1.02 },
+    { "value": 0.550, "saturation": 0.98 },
+    { "value": 0.740, "saturation": 0.92 },
+    { "value": 0.800, "saturation": 0.88 },
+    { "value": 0.860, "saturation": 0.80 }
+  ]
+}
