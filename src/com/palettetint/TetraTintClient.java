@@ -41,7 +41,7 @@ public final class TetraTintClient {
     }
 
     @SubscribeEvent
-    public void onTextureStitch(TextureStitchEvent.Post event) {
+    public static void onTextureStitch(TextureStitchEvent.Post event) {
         TemplateResolver.clear();
         DynamicTextureCache.clear();
         TakeoverConfig.reload();
