@@ -2,7 +2,7 @@
 
 ![模组图标](resources/icon.png)
 
-为 Minecraft Forge 1.20.1 提供可配置的动态调色机制：**灰度模板 + 材料颜色 + 调色规则**共同生成贴图；同时保留 Tetra 6.x 模块化物品适配，并支持普通物品规则绑定与公开 API 接入。
+为 Minecraft Forge 1.20.1 提供可配置的动态调色机制：**灰度模板 + 材料颜色 + 调色规则**共同生成贴图；同时适配 Tetra 6.x 模块化物品，并支持普通物品规则绑定与公开 API 接入。
 
 - 模组 ID：`palette_tint`
 - 当前版本：`1.20.1-1.2.8`
@@ -23,8 +23,7 @@
 1. 将 `palette_tint-1.20.1-1.2.8.jar` 放入整合包的 `mods` 目录。
 2. 确保已安装 Forge 1.20.1（47.x）、Tetra 6.x 与 mutil 6.x。
 3. 首次启动后会自动生成 `config/palette_tint/` 下的配置、模板与规则目录。
-4. 从 1.0.x 升级时，若 `config/palette_tint/` 不存在，会自动复制旧 `config/tetra_tint/` 中的配置、模板和规则；旧目录保留不删除。旧物品 NBT `tetra_tint:palette_rule` 仍可读取，写入新值时迁移为 `palette_tint:rule`。
-5. 因模组 ID 已变更，安装 1.1.0 前需移除旧的 `tetra_tint-*.jar`，避免两个模组同时加载。
+
 
 ### 指令
 
